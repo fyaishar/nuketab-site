@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Nuketab privacy policy</title>
+    <meta name="description" content="What Nuketab saves on your computer, what it sends and to whom, and what it never does." />
+    <style>
+      :root { --page: #ffffff; --text: #1f1f1f; --quiet: #474747; --line: #e1e3e1; --link: #985601; }
+      @media (prefers-color-scheme: dark) { :root { --page: #191b1f; --text: #dadbe5; --quiet: #c2c3cc; --line: #44474e; --link: #febc2e; } }
+      body { margin: 0; background: var(--page); color: var(--text); font: 15px/24px system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; }
+      main { max-width: 680px; margin: 0 auto; padding: 40px 24px 64px; }
+      h1 { margin: 0 0 4px; font-size: 28px; font-weight: 400; line-height: 36px; }
+      h2 { margin: 32px 0 8px; padding-top: 16px; border-top: 1px solid var(--line); font-size: 17px; font-weight: 500; }
+      p, li { margin: 8px 0; }
+      ul { padding-left: 20px; }
+      .quiet { color: var(--quiet); }
+      a { color: var(--link); }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Nuketab privacy policy</h1>
+      <p class="quiet">Last updated: December 19, 2026</p>
+
+      <p>Nuketab is a Chrome extension that closes your tabs and brings them back exactly as they were. It is made by Fadi Saleh.</p>
+      <p><strong>The short version:</strong> what Nuketab saves stays on your computer. Nuketab has no server that holds your tabs, no account, no analytics and no ads. Something leaves your computer only if you turn on one of the optional features below and say yes to the notice that says what is sent, and then it goes to OpenAI and Anthropic with your own keys.</p>
+
+      <h2>What Nuketab saves on your computer</h2>
+      <p><strong>Nuketab asks first.</strong> A new install is off, and shows you the list below. Until you say yes to it, Nuketab runs on no page, watches no tab, saves nothing about your browsing and won't close a tab. If what Nuketab saves ever changes, it turns off and asks you again.</p>
+      <p>To bring a tab back the way you left it, Nuketab saves, in Chrome's storage for the extension on your computer:</p>
+      <ul>
+        <li>your windows, tabs and tab groups: each tab's address, title, position and whether it was pinned;</li>
+        <li>each tab's Back and Forward history, and when you used it and for how long;</li>
+        <li>where you were on a page: how far you had scrolled, what you had opened on it, and where a video or audio player was;</li>
+        <li>what you typed into ordinary fields and had not sent, and what you clicked on the page, so the page can be set the same way again;</li>
+        <li>the page's main text, a picture of the page, and a copy of the page, so you can see the saved version if the page has changed or is gone;</li>
+        <li>copies of files you attached to a form and had not sent.</li>
+      </ul>
+      <p><strong>Never saved:</strong> what you type into password fields, card and payment fields, one-time-code fields, or fields for ID and bank numbers. A saved picture or copy of a page shows whatever that page was showing.</p>
+      <p><strong>Incognito:</strong> Nuketab sees incognito tabs only if you allow it to in Chrome's settings. What it saves from them is kept apart, is never sent anywhere, and is never in a copy you save.</p>
+
+      <h2>What leaves your computer, and only with your yes</h2>
+      <p>Three optional features send something. Each is behind its own switch in Nuketab's Settings, and a switch alone sends nothing: Nuketab shows you what would be sent and waits for you to press yes. If what is sent ever changes, Nuketab stops sending and asks you again. You can take your yes back in Settings at any time.</p>
+      <ul>
+        <li><strong>Grouping the tabs you nuke into clusters.</strong> After each nuke, the site, title, headline, headings and opening text of the nuked tabs (and any you kept open at it), and how much you clicked, typed and scrolled on each (counts only, never what you typed), go to OpenAI to group them, with the site and title of the page each was opened from. Each cluster's tabs go to Anthropic's Claude to name it: the same details, plus which tabs you spent time on or edited, and roughly when they were used (the weekday and part of the day). When OpenAI is unsure where a tab belongs, the same details of that tab, and of the few clusters it might belong with, go to Claude.</li>
+        <li><strong>Keeping clusters ready while you browse.</strong> A second switch, off unless you turn it on. With this switch on, the same details of every tab you have open are sent to OpenAI and Anthropic while you browse, whether or not you ever nuke it.</li>
+        <li><strong>Letting Claude fix a restored page that came back wrong.</strong> Off unless you turn it on. A picture of the page as you left it, a picture of it now, the site's name, what differs, and the names of the page's buttons and tabs go to Anthropic's Claude, with your own Claude key.</li>
+      </ul>
+      <p><strong>Never sent:</strong> incognito tabs, password and sign-in pages, what you typed, or full page addresses. Claude's fixing also never runs on payment sites or on pages with a password, card or one-time-code field.</p>
+
+      <h2>Who receives it</h2>
+      <ul>
+        <li><strong>OpenAI</strong> (grouping), and <strong>Anthropic</strong> (naming clusters, a second look at unsure tabs, and fixing pages). No one else.</li>
+        <li>These requests are made with your own OpenAI and Anthropic API keys, which you paste into Settings. They go straight from your browser to OpenAI and Anthropic, under your own accounts with them, and what those companies do with them is governed by your agreements with them and their privacy policies. Nuketab's maker never receives them.</li>
+        <li>Your keys are kept in Chrome's storage for the extension on your computer and are only ever sent to the company each belongs to.</li>
+      </ul>
+
+      <h2>Other connections Nuketab makes</h2>
+      <ul>
+        <li><strong>A daily list of site names.</strong> Once a day Nuketab downloads a small signed file of site names (for example, sites that are sign-in pages) from <span class="quiet">nt-r-4kq9x2.onrender.com</span>, hosted on Render. The request carries no cookies and nothing about you or your tabs. Like any web request, the host sees the address your computer connects from.</li>
+        <li><strong>The sites you restore.</strong> When you bring a tab back, Chrome loads that page from its site, as it does when you open it yourself.</li>
+        <li><strong>Site icons in the Log.</strong> The Log shows each saved tab's site icon. Chrome loads that icon from the site it belongs to (or from its own cache) when you open the Log.</li>
+        <li><strong>Saved copies of pages.</strong> When you open the saved copy of a page, a picture that was not saved inside the copy may be loaded from the site it came from.</li>
+      </ul>
+
+      <h2>What Nuketab's maker receives</h2>
+      <p>Nothing, unless you send it yourself. Nuketab keeps a short log of its own errors on your computer, with private details removed. "Report a problem" in Settings copies a report for you to read and send by email if you choose to; Nuketab does not send it.</p>
+
+      <h2>How your information is used</h2>
+      <ul>
+        <li>Only to close your tabs, bring them back as they were, and help you find them again (the clusters).</li>
+        <li>It is never sold, never used for advertising, and never used to decide whether to lend to you or anything like it.</li>
+        <li>No person at Nuketab can read what you have saved, because it never reaches Nuketab's maker.</li>
+      </ul>
+      <p>The use of information received from Google APIs will adhere to the <a href="https://developer.chrome.com/docs/webstore/program-policies/policies">Chrome Web Store User Data Policy</a>, including the Limited Use requirements.</p>
+
+      <h2>Keeping and deleting</h2>
+      <ul>
+        <li>What Nuketab saves stays in this browser on this computer until you remove it. Nothing syncs.</li>
+        <li>Removing Nuketab from Chrome deletes everything it saved.</li>
+        <li>"Remove keys" in Settings deletes your keys, switches the sending features off and takes back every yes.</li>
+        <li>"Save a copy" in Settings makes a file of your saved tabs that you keep yourself. It is not locked with a password, so keep it somewhere private. Incognito tabs, your keys and your settings are never in it.</li>
+      </ul>
+
+      <h2>Children</h2>
+      <p>Nuketab is not directed at children under 13.</p>
+
+      <h2>Changes to this policy</h2>
+      <p>If what Nuketab saves or sends changes, this page will change and its date with it. If what is sent changes, Nuketab also stops sending and asks for your yes again inside the extension.</p>
+
+      <h2>Contact</h2>
+      <p>Questions about this policy: <a href="mailto:hello@nuketab.com">hello@nuketab.com</a>.</p>
+    </main>
+  </body>
+</html>
